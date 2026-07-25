@@ -24,7 +24,7 @@ SQL – Data extraction and cleaning
 
 Power BI – Data visualization and dashboard design
 
-Python (TextBlob) – Sentiment analysis
+Python (NLTK) – Sentiment analysis
 
 DAX – Calculated columns, measures, and KPIs
 
